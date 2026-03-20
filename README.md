@@ -87,5 +87,3 @@ Blinkit Grocery Sales Dataset including:
 This dashboard helps businesses understand sales performance and optimize decision-making using data-driven insights.
 
 ---
-
-Give it a star ⭐ on GitHub!
